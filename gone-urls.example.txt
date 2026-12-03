@@ -1,0 +1,4 @@
+# Retired URLs to return HTTP 410 Gone (copy to gone-urls.txt)
+# One path per line; leading/trailing slashes are normalized automatically.
+/legacy-category/removed-article/
+/old-promo-2023/
